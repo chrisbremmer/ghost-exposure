@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-ghost-exposure-26261776",
+  "title": "Ghost Exposure",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-ghost-exposure-26261776-a.gbc",
+      "sha256": "26261776aacf409d9cd335bbc7ea9d3e9e685ff821ffee6b882bc8d842598307",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Timing puzzle"
+  ],
+  "description": "One brake, two ghosts. The arrows show their landing spots if you let go now. Park both arrows on the bright bars before the timer runs out.",
+  "controls": [
+    "Start begins the roll.",
+    "Hold A to stop the top ghost or B to stop the bottom one. Release to glide.",
+    "Select restarts a live shot.",
+    "Press A after a photo to retry or advance."
+  ],
+  "instructions": "Photograph both spirits inside their outlines at the flash. Finish all six shots and center both ghosts for gold.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/ghost-exposure",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
